@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Discuss a custom treehouse, timber platform, gazebo, or zip line with Canopy Treehouses.">
+<title>Contact | Canopy Treehouses</title>
+<link rel="stylesheet" href="style.css">
+<script src="inquiry.js" defer></script>
+<script src="locations.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell nav">
+<a class="brand" href="index.html" aria-label="Canopy Treehouses home"><span>CANOPY</span><small>TREEHOUSES</small></a>
+<nav aria-label="Main navigation"><a href="index.html#services">Services</a><a href="index.html#gallery">Gallery</a><a href="contact.html" aria-current="page">Contact</a></nav>
+</div></header>
+<main id="main" class="contact-page">
+<div class="shell section contact-layout">
+<div class="contact-intro">
+<h1>Let’s talk about your project.</h1>
+<p>Tell us about your property, what you’d like to build, and how you plan to use it.</p>
+<figure><img src="assets/treehouse-deck.jpg" alt="Treehouse with an open timber deck and stairs"><figcaption>Treehouse and deck</figcaption></figure>
+<p>You can also email us at <a href="mailto:info@canopytreehouses.com">info@canopytreehouses.com</a></p>
+</div>
+<form class="contact-form" id="project-form" data-email="info@canopytreehouses.com">
+<p class="contact-note">Fields marked * are required. <a href="privacy.html">How we use the details you send</a>.</p>
+<fieldset>
+<legend>Your details</legend>
+<div class="form-grid">
+<label>First name *<input name="givenName" autocomplete="given-name" required maxlength="100"></label>
+<label>Last name *<input name="familyName" autocomplete="family-name" required maxlength="100"></label>
+<label>Email *<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+<label>Phone<input name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(123) 456-7890" pattern="\([0-9]{3}\) [0-9]{3}-[0-9]{4}" title="Enter a 10-digit phone number"></label>
+<label>Company<input name="company" autocomplete="organization" maxlength="100"></label>
+<label>Job title<input name="jobTitle" autocomplete="organization-title" maxlength="100"></label>
+</div>
+</fieldset>
+<fieldset>
+<legend>Project location</legend>
+<div class="form-grid">
+<label class="full-width">Project city and state *<input name="location" list="project-locations" placeholder="City, State" autocomplete="off" required maxlength="120"></label>
+<datalist id="project-locations"></datalist>
+<label>ZIP code<input name="postalCode" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" title="Enter a 5-digit ZIP code"></label>
+</div>
+</fieldset>
+<fieldset>
+<legend>Project details</legend>
+<div class="form-grid">
+<label>Ideal timeline<select name="timeline"><option value="">Select a timeframe</option><option>Within 3 months</option><option>3–6 months</option><option>6–12 months</option><option>More than 12 months</option><option>Just exploring</option></select></label>
+<label>Estimated budget
+<select name="budget">
+<option value="">Select a budget range</option>
+<option>I don't know</option>
+<option>Under $10,000</option>
+<option>$10,000 – $25,000</option>
+<option>$25,000 – $75,000</option>
+<option>$75,000 – $150,000</option>
+<option>$150,000 – $300,000</option>
+<option>$300,000 – $500,000</option>
+<option>$500,000+</option>
+</select>
+</label>
+<fieldset class="contact-interests full-width">
+<legend>What are you interested in?</legend>
+<div class="interest-options">
+<label><input type="checkbox" name="type" value="Treehouse"> Treehouse</label>
+<label><input type="checkbox" name="type" value="Platform"> Platform</label>
+<label><input type="checkbox" name="type" value="Gazebo"> Gazebo</label>
+<label><input type="checkbox" name="type" value="Zip line"> Zip line</label>
+</div>
+</fieldset>
+<div id="treehouse-package-field" class="full-width" hidden>
+<label>Treehouse package
+<select name="treehousePackage" disabled>
+<option value="">Choose a package (optional)</option>
+<option>Base</option>
+<option>Technology</option>
+<option>Furnishing</option>
+<option>All-inclusive</option>
+<option>Help me choose</option>
+</select>
+</label>
+</div>
+<label class="full-width">What would you like to build? *<textarea name="details" rows="5" required maxlength="1500"></textarea></label>
+</div>
+</fieldset>
+<p id="inquiry-status" role="status">We'll open a draft in your email app. You can review it and send it from there.</p>
+<button class="button" type="submit" disabled>Open email draft <span aria-hidden="true">↗</span></button>
+</form>
+</div>
+</main>
+<footer><div class="shell nav"><a class="brand" href="index.html" aria-label="Canopy Treehouses home"><span>CANOPY</span><small>TREEHOUSES</small></a><a href="index.html#services">Explore services ↗</a><nav class="footer-links" aria-label="Site information"><a href="privacy.html">Privacy Policy</a><a href="project-information.html">Project information</a></nav></div></footer>
+</body>
+</html>
