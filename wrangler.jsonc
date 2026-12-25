@@ -1,0 +1,8 @@
+{
+  "name": "canopy-treehouses",
+  "compatibility_date": "2026-12-24",
+  "assets": {
+    "directory": "./canopy-treehouses/dist",
+    "html_handling": "none"
+  }
+}
